@@ -31,5 +31,6 @@ How to Run
 python hangman.py
 
 Author
+Chelka Manasa
 
 Python Programming Internship Project
